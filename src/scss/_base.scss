@@ -17,3 +17,8 @@ img {
 ul {
   list-style: none;
 }
+
+.container {
+  min-height: 100%;
+  display: flex;
+}
