@@ -1,4 +1,3 @@
-const postcss = require('gulp-postcss');
 const gulp = require('gulp');
 const newer = require('gulp-newer');
 const sourcemaps = require('gulp-sourcemaps');
@@ -9,6 +8,18 @@ const log = require('fancy-log');
 const browserSync = require('browser-sync').create();
 
 module.exports = () => {
+  const AUTOPREFIXER_BROWSERS = [
+    'ie >= 10',
+    'ie_mob >= 10',
+    'ff >= 30',
+    'chrome >= 34',
+    'safari >= 7',
+    'opera >= 23',
+    'ios >= 7',
+    'android >= 4.4',
+    'bb >= 10'
+  ];
+
   var plugins = [
     cssnano()
   ];
