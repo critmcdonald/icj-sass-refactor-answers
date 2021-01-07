@@ -14,23 +14,25 @@
     list-style-type: square;  
   }  
 
-  h1 {
-    font-size: 62px;
-    -webkit-margin-before: 0;
-    padding-top: 40px;
-  }
-
   p {
     width: 55%;
     min-width: 550px;
   }
 
+  img, video {
+    width: 550px;
+    height: 350px;
+    margin-bottom: 30px;
+  }
+  
+
+// added for homework
   a {
     color: inherit;
-    padding-left: 30px;
     text-decoration: none;
   }
 
+// added for homework
   a:hover {
     text-decoration: underline;
   }

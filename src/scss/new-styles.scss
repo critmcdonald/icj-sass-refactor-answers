@@ -1,6 +1,7 @@
 $primary-color: rgb(109, 42, 148);
 $secondary-color: #FFF;
 
+@import 'reset';
 @import 'base';
 @import 'nav';
 @import 'content';
