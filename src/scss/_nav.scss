@@ -1,18 +1,19 @@
 .nav {
   width: 15%;
   min-width: 140px;
-  color: $primary-color;
-  padding-top: 55px;
-  padding-right: 30px;
+  padding-top: 35px;
+  padding-right: 15px;
+  padding-left: 15px;
   text-align: center;
-  h4 {
-    -webkit-margin-before: 0;
-    margin-left: 50px;
-  }
+  color: $primary-color;
+  
+  // added for homework
   a:link, a:visited {
     color: $primary-color;
     text-decoration: none;
   }
+  
+  // added for homework
   a:hover {
     text-decoration: underline;
   }
