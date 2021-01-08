@@ -24,16 +24,13 @@
     height: 350px;
     margin-bottom: 30px;
   }
-  
 
-// added for homework
   a {
     color: inherit;
     text-decoration: none;
   }
 
-// added for homework
-  a:hover {
+  a:link {
     text-decoration: underline;
   }
 

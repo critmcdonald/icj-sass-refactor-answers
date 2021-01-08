@@ -7,11 +7,13 @@
   text-align: center;
   color: $primary-color;
   
+  // added for homework
   a:link, a:visited {
     color: $primary-color;
     text-decoration: none;
   }
   
+  // added for homework
   a:hover {
     text-decoration: underline;
   }
