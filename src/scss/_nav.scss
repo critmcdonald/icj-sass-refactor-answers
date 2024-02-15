@@ -6,6 +6,10 @@
   padding-left: 15px;
   text-align: center;
   color: $primary-color;
+
+  ul {
+    list-style-type: none;
+  }
   
   // added for homework
   a:link, a:visited {
